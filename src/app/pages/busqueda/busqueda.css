@@ -1,0 +1,249 @@
+/* RETRO THEME - POLISHED */
+
+:host {
+    display: block;
+    font-family: 'Courier New', Courier, monospace;
+    --retro-yellow: #FFD60A;
+    --retro-cyan: #00f2ea;
+    --retro-red: #ff4d4d;
+    --retro-black: #000000;
+    --retro-border: 3px solid var(--retro-black);
+    --retro-shadow: 4px 4px 0px var(--retro-black);
+    --retro-shadow-hover: 6px 6px 0px var(--retro-black);
+}
+
+/* GENERAL LAYOUT SPLIT */
+/* Ensure the rows handle the spacing well */
+.row {
+    margin-top: 1rem;
+}
+
+/* CARDS */
+.card {
+    border: var(--retro-border) !important;
+    border-radius: 0 !important;
+    box-shadow: var(--retro-shadow) !important;
+    background-color: white;
+    margin-bottom: 2rem;
+    overflow: visible !important;
+    /* Allow shadow to show */
+}
+
+.card-body {
+    padding: 1.5rem !important;
+    /* More breathing room */
+}
+
+/* HEADERS & LABELS */
+h2 {
+    font-weight: 900;
+    text-transform: uppercase;
+    background: var(--retro-yellow);
+    border: var(--retro-border);
+    box-shadow: var(--retro-shadow);
+    padding: 0.5rem 1rem;
+    display: inline-block;
+    margin-bottom: 2rem;
+}
+
+.form-label {
+    text-transform: uppercase;
+    font-weight: 800;
+    font-size: 0.9rem;
+    letter-spacing: 1px;
+    background: var(--retro-black);
+    color: white !important;
+    padding: 2px 8px;
+    display: inline-block;
+    margin-bottom: 0.8rem;
+    margin-right: 10px;
+}
+
+/* INPUTS */
+.form-control,
+.form-select {
+    border: var(--retro-border) !important;
+    border-radius: 0 !important;
+    padding: 0.75rem 1rem;
+    font-weight: bold;
+    font-size: 1rem;
+    box-shadow: none;
+    height: auto;
+    width: 300px;
+    margin: 5px;
+}
+
+.form-control:focus,
+.form-select:focus {
+    background-color: #fffbe6;
+    border-color: var(--retro-black) !important;
+    box-shadow: none !important;
+    outline: 2px dashed var(--retro-black);
+    outline-offset: -5px;
+}
+
+.input-group {
+    gap: 5px;
+    /* Separate input and buttons slightly for retro chunky look */
+    align-items: stretch;
+}
+
+/* BUTTONS */
+.btn {
+    border: var(--retro-border) !important;
+    border-radius: 0 !important;
+    text-transform: uppercase;
+    font-weight: 900;
+    letter-spacing: 1px;
+    padding: 0.75rem 1.5rem;
+    box-shadow: var(--retro-shadow) !important;
+    transition: all 0.1s;
+    margin-left: 0 !important;
+}
+
+.btn:hover {
+    transform: translate(-2px, -2px);
+    box-shadow: var(--retro-shadow-hover) !important;
+}
+
+.btn:active {
+    transform: translate(2px, 2px);
+    box-shadow: none !important;
+}
+
+.btn-primary {
+    background-color: var(--retro-cyan) !important;
+    color: black !important;
+}
+
+.btn-outline-secondary,
+.btn-danger {
+    background-color: var(--retro-red) !important;
+    color: black !important;
+}
+
+/* RESULTS LIST */
+.list-group {
+    display: flex;
+    flex-direction: column;
+    gap: 1.5rem;
+    /* Increased gap */
+    width: 100%;
+}
+
+.list-group-item {
+    display: block;
+    /* Ensure it's a block container */
+    position: relative;
+    border: var(--retro-border) !important;
+    border-radius: 0 !important;
+    padding: 1.5rem;
+    box-shadow: var(--retro-shadow) !important;
+    transition: all 0.2s;
+    background: white;
+    margin-bottom: 0px;
+    /* Gap handled by parent */
+    height: auto;
+    overflow: hidden;
+    /* Contain floats/margins */
+}
+
+.list-group-item:hover {
+    background-color: var(--retro-yellow) !important;
+    transform: translate(-3px, -3px);
+    box-shadow: var(--retro-shadow-hover) !important;
+    cursor: pointer;
+    z-index: 10;
+}
+
+/* Internal Layout Fix */
+.list-group-item>div {
+    display: flex !important;
+    justify-content: space-between;
+    align-items: flex-start;
+    /* Aligns text top, badge top */
+    gap: 1rem;
+}
+
+.list-group-item .fw-bold {
+    font-size: 1.2rem;
+    text-transform: uppercase;
+    text-decoration: underline;
+    text-decoration-thickness: 3px;
+    margin-bottom: 0.5rem;
+    display: block;
+    line-height: 1.2;
+}
+
+.list-group-item small {
+    font-size: 0.9rem;
+    color: #000 !important;
+    /* Retro black text */
+    display: block;
+    font-family: 'Courier New', Courier, monospace;
+    line-height: 1.4;
+}
+
+/* BADGES */
+.badge {
+    background-color: white !important;
+    color: black !important;
+    border: 2px solid black;
+    border-radius: 0 !important;
+    padding: 0.5rem;
+    font-size: 0.8rem;
+    box-shadow: 2px 2px 0px black;
+}
+
+/* ALERTS */
+.alert {
+    border: var(--retro-border) !important;
+    border-radius: 0 !important;
+    background: repeating-linear-gradient(45deg,
+            #fff,
+            #fff 10px,
+            #fee 10px,
+            #fee 20px);
+    color: var(--retro-black);
+    font-weight: bold;
+    text-align: center;
+    padding: 2rem;
+    box-shadow: var(--retro-shadow);
+}
+
+/* ANIMATION */
+.list-group-item {
+    animation: slideUp 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275) backwards;
+}
+
+.list-group-item:nth-child(1) {
+    animation-delay: 0.05s;
+}
+
+.list-group-item:nth-child(2) {
+    animation-delay: 0.1s;
+}
+
+.list-group-item:nth-child(3) {
+    animation-delay: 0.15s;
+}
+
+.list-group-item:nth-child(4) {
+    animation-delay: 0.2s;
+}
+
+.list-group-item:nth-child(5) {
+    animation-delay: 0.25s;
+}
+
+@keyframes slideUp {
+    from {
+        opacity: 0;
+        transform: translateY(50px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}

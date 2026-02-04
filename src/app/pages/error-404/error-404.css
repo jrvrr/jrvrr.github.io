@@ -1,0 +1,136 @@
+/* RETRO THEME VARIABLES */
+:host {
+    display: block;
+    font-family: 'Courier New', Courier, monospace;
+    --retro-yellow: #FFD60A;
+    --retro-cyan: #00f2ea;
+    --retro-red: #ff4d4d;
+    --retro-black: #000000;
+    --retro-border: 2px solid var(--retro-black);
+    --retro-shadow: 6px 6px 0px var(--retro-black);
+    --retro-radius: 12px;
+}
+
+.retro-title {
+    font-weight: 900;
+    text-transform: uppercase;
+    background: var(--retro-red);
+    /* Red for Error topic */
+    color: white;
+    border: var(--retro-border);
+    box-shadow: var(--retro-shadow);
+    padding: 0.75rem 1.5rem;
+    display: inline-block;
+    border-radius: var(--retro-radius);
+
+    opacity: 0;
+    animation: fadeInDown 0.8s ease-out forwards;
+}
+
+.retro-text {
+    font-weight: bold;
+    line-height: 1.6;
+    opacity: 0;
+    animation: fadeIn 0.8s ease-out forwards 0.2s;
+}
+
+/* STEPS */
+.retro-step-item {
+    background-color: white;
+    border: var(--retro-border);
+    padding: 2rem;
+    box-shadow: var(--retro-shadow);
+    height: 100%;
+    border-radius: var(--retro-radius);
+    transition: transform 0.2s;
+
+    opacity: 0;
+    animation: slideUp 0.6s ease-out forwards;
+}
+
+.retro-step-item:hover {
+    transform: translate(-3px, -3px);
+    box-shadow: 10px 10px 0px var(--retro-black);
+}
+
+.retro-step-number {
+    font-size: 2rem;
+    font-weight: 900;
+    color: var(--retro-red);
+    margin-right: 1.5rem;
+    line-height: 1;
+    border: 3px solid var(--retro-red);
+    width: 50px;
+    height: 50px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color: #fff0f0;
+    border-radius: 50%;
+    box-shadow: 2px 2px 0px rgba(0, 0, 0, 0.2);
+}
+
+/* ALERT */
+.retro-alert {
+    background-color: var(--retro-yellow);
+    border: var(--retro-border);
+    padding: 2.5rem;
+    text-align: center;
+    box-shadow: var(--retro-shadow);
+    transform: rotate(1deg);
+    border-radius: var(--retro-radius);
+
+    opacity: 0;
+    animation: slideUp 0.6s ease-out forwards 0.5s;
+}
+
+/* UTILS */
+.delay-1 {
+    animation-delay: 0.1s;
+}
+
+.delay-2 {
+    animation-delay: 0.2s;
+}
+
+.delay-3 {
+    animation-delay: 0.3s;
+}
+
+.delay-4 {
+    animation-delay: 0.4s;
+}
+
+@keyframes slideUp {
+    from {
+        opacity: 0;
+        transform: translateY(30px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+@keyframes fadeInDown {
+    from {
+        opacity: 0;
+        transform: translateY(-30px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+    }
+
+    to {
+        opacity: 1;
+    }
+}

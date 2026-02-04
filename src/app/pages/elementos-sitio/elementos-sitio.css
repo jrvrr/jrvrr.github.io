@@ -1,0 +1,68 @@
+/* RETRO THEME VARIABLES */
+:host {
+    display: block;
+    font-family: 'Courier New', Courier, monospace;
+    --retro-yellow: #FFD60A;
+    --retro-cyan: #00f2ea;
+    --retro-black: #000000;
+    --retro-border: 3px solid var(--retro-black);
+    --retro-shadow: 5px 5px 0px var(--retro-black);
+}
+
+h2 {
+    font-weight: 900;
+    text-transform: uppercase;
+    background: white;
+    box-shadow: var(--retro-shadow);
+    padding: 0.5rem 1rem;
+    border: var(--retro-border);
+}
+
+/* CARDS */
+.card {
+    border: var(--retro-border) !important;
+    border-radius: 0 !important;
+    box-shadow: var(--retro-shadow) !important;
+    background-color: white;
+    transition: transform 0.2s;
+    margin-bottom: 20px;
+}
+
+.card:hover {
+    transform: translate(-3px, -3px);
+    box-shadow: 8px 8px 0px var(--retro-black) !important;
+}
+
+.card-header {
+    border-bottom: var(--retro-border) !important;
+    border-radius: 0 !important;
+    padding: 1rem;
+    letter-spacing: 1px;
+}
+
+/* Specific Header Colors for this page */
+.bg-dark {
+    background-color: var(--retro-black) !important;
+    color: white !important;
+}
+
+.bg-warning {
+    background-color: var(--retro-yellow) !important;
+    color: black !important;
+}
+
+.bg-secondary {
+    background-color: #d1d5db !important;
+    /* Light gray retro */
+    color: black !important;
+}
+
+.alert {
+    border: var(--retro-border);
+    border-radius: 0;
+    background-color: #e0f2fe;
+    /* Light blue retro */
+    color: black;
+    box-shadow: var(--retro-shadow);
+    font-family: 'Courier New', Courier, monospace;
+}

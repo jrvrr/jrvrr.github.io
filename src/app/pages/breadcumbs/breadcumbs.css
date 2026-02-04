@@ -1,0 +1,77 @@
+/* RETRO THEME VARIABLES */
+:host {
+    display: block;
+    font-family: 'Courier New', Courier, monospace;
+    --retro-yellow: #FFD60A;
+    --retro-cyan: #00f2ea;
+    --retro-black: #000000;
+    --retro-border: 3px solid var(--retro-black);
+    --retro-shadow: 5px 5px 0px var(--retro-black);
+}
+
+.retro-title {
+    font-weight: 900;
+    text-transform: uppercase;
+    background: var(--retro-yellow);
+    border: var(--retro-border);
+    box-shadow: var(--retro-shadow);
+    padding: 0.5rem 1rem;
+    display: inline-block;
+}
+
+.retro-subtitle {
+    border-bottom: 5px solid black;
+    display: inline-block;
+    padding-bottom: 5px;
+    text-transform: uppercase;
+}
+
+.retro-text {
+    font-weight: bold;
+    line-height: 1.6;
+}
+
+/* CARDS */
+.retro-card {
+    border: var(--retro-border) !important;
+    border-radius: 0 !important;
+    box-shadow: var(--retro-shadow) !important;
+    background-color: white;
+    transition: transform 0.2s;
+    margin-bottom: 20px;
+}
+
+.retro-card:hover {
+    transform: translate(-3px, -3px);
+    box-shadow: 7px 7px 0px var(--retro-black) !important;
+    background-color: #f0f0f0;
+}
+
+.retro-alert {
+    border: var(--retro-border);
+    background-color: var(--retro-cyan);
+    padding: 1rem;
+    font-weight: bold;
+    text-align: center;
+    box-shadow: var(--retro-shadow);
+}
+
+/* LIST ITEMS */
+.retro-list-item {
+    border: var(--retro-border) !important;
+    border-radius: 0 !important;
+    margin-bottom: 1rem;
+    box-shadow: var(--retro-shadow) !important;
+    transition: all 0.2s;
+}
+
+.retro-list-item:hover {
+    transform: translate(-5px, 0);
+    background-color: var(--retro-yellow);
+    cursor: default;
+}
+
+.retro-list-item h5 {
+    border-bottom: 2px solid black;
+    padding-bottom: 5px;
+}

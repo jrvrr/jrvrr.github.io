@@ -1,0 +1,251 @@
+/* RETRO THEME VARIABLES & BASE */
+:host {
+    display: block;
+    font-family: 'Courier New', Courier, monospace;
+    --retro-yellow: #FFD60A;
+    --retro-cyan: #00f2ea;
+    --retro-magenta: #ff00ff;
+    /* Added for accents */
+    --retro-black: #000000;
+    --retro-border: 3px solid var(--retro-black);
+    --retro-shadow: 5px 5px 0px var(--retro-black);
+    --retro-shadow-hover: 8px 8px 0px var(--retro-black);
+}
+
+/* TYPOGRAPHY */
+.retro-title {
+    font-weight: 900;
+    text-transform: uppercase;
+    background: var(--retro-yellow);
+    border: var(--retro-border);
+    box-shadow: var(--retro-shadow);
+    padding: 0.5rem 1rem;
+    display: inline-block;
+}
+
+.section-badge {
+    display: inline-block;
+    background-color: var(--retro-black);
+    color: white;
+    font-weight: bold;
+    padding: 0.2rem 0.8rem;
+    font-size: 0.9rem;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
+/* RETRO CARDS */
+.retro-card {
+    background-color: white;
+    border: var(--retro-border);
+    box-shadow: var(--retro-shadow);
+    transition: all 0.3s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+    height: 100%;
+    margin: 20px;
+}
+
+.retro-card:hover {
+    transform: translate(-3px, -3px);
+    box-shadow: var(--retro-shadow-hover);
+    border-color: var(--retro-black);
+}
+
+.icon-box {
+    width: 50px;
+    height: 50px;
+    background-color: var(--retro-yellow);
+    border: 2px solid var(--retro-black);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-weight: 900;
+    font-size: 1.2rem;
+    box-shadow: 3px 3px 0px var(--retro-black);
+}
+
+/* LISTS */
+.retro-check-list {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.retro-check-list li {
+    display: flex;
+    align-items: flex-start;
+    margin-bottom: 1.2rem;
+}
+
+.check-icon {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    min-width: 30px;
+    height: 30px;
+    background-color: var(--retro-cyan);
+    border: 2px solid var(--retro-black);
+    margin-right: 15px;
+    font-weight: bold;
+    box-shadow: 3px 3px 0px var(--retro-black);
+}
+
+/* CIRCULAR STATS */
+.circular-stat-wrapper {
+    display: flex;
+    align-items: center;
+    gap: 1.5rem;
+    text-align: left;
+}
+
+
+.circular-stat-wrapper:hover {
+    transform: scale(1.05);
+}
+
+.circular-stat-wrapper h4 {
+    margin: 0;
+}
+
+.circular-stat-wrapper p {
+    margin: 0;
+}
+
+.stats-row {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: stretch;
+}
+
+.stats-row .col-md-4 {
+    display: flex;
+    justify-content: center;
+}
+
+
+.circle-outer {
+    width: 160px;
+    height: 160px;
+    border-radius: 50%;
+    position: relative;
+    border: var(--retro-border);
+    background-color: white;
+    box-shadow: var(--retro-shadow);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.circle-inner {
+    width: 120px;
+    height: 120px;
+    border-radius: 50%;
+    background-color: var(--retro-black);
+    /* Inner darkness */
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    z-index: 2;
+    /* On top of SVG */
+}
+
+.stat-number {
+    color: var(--retro-yellow);
+    font-size: 2rem;
+    font-weight: 900;
+}
+
+svg {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    z-index: 1;
+    transform: rotate(-90deg);
+    /* Start from top */
+    overflow: visible;
+    /* Allow stroke to bleed if needed */
+}
+
+circle {
+    fill: none;
+    stroke: var(--retro-yellow);
+    stroke-width: 90;
+    /* Thick enough to fill efficiently or look like a donut */
+    stroke-dasharray: 440;
+    stroke-dashoffset: 440;
+    /* Start empty */
+    transition: stroke-dashoffset 1.5s ease-out;
+    /* Adjust stroke-width and R to match design.
+       R=70, C=440.
+       If stroke-width is huge, it fills inward.
+    */
+    stroke-width: 20px;
+}
+
+/* Hover Effect: Load to percentage */
+.circular-stat-wrapper:hover circle {
+    stroke-dashoffset: calc(440 - (440 * var(--percent) / 100));
+}
+
+/* ANIMATIONS */
+@keyframes fadeInUp {
+    from {
+        opacity: 0;
+        transform: translateY(30px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+@keyframes fadeInLeft {
+    from {
+        opacity: 0;
+        transform: translateX(-30px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateX(0);
+    }
+}
+
+@keyframes fadeInRight {
+    from {
+        opacity: 0;
+        transform: translateX(30px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateX(0);
+    }
+}
+
+.fade-in-up {
+    animation: fadeInUp 0.8s ease-out forwards;
+}
+
+.fade-in-left {
+    animation: fadeInLeft 0.8s ease-out forwards;
+}
+
+.fade-in-right {
+    animation: fadeInRight 0.8s ease-out forwards;
+}
+
+.delay-1 {
+    animation-delay: 0.2s;
+}
+
+.delay-2 {
+    animation-delay: 0.4s;
+}
+
+.delay-3 {
+    animation-delay: 0.6s;
+}
