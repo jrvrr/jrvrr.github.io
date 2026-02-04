@@ -1,6 +1,6 @@
 
 export default {
-  basePath: '/jrvrr.github.io',
+  basePath: '/',
   supportedLocales: {
   "en-US": ""
 },

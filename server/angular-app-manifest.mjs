@@ -2,48 +2,48 @@
 export default {
   bootstrap: () => import('./main.server.mjs').then(m => m.default),
   inlineCriticalCss: true,
-  baseHref: '/jrvrr.github.io/',
+  baseHref: '/',
   locale: undefined,
   routes: [
   {
     "renderMode": 2,
-    "route": "/jrvrr.github.io"
+    "route": "/"
   },
   {
     "renderMode": 2,
-    "route": "/jrvrr.github.io/elementos"
+    "route": "/elementos"
   },
   {
     "renderMode": 2,
-    "route": "/jrvrr.github.io/menu"
+    "route": "/menu"
   },
   {
     "renderMode": 2,
-    "route": "/jrvrr.github.io/breadcrumbs"
+    "route": "/breadcrumbs"
   },
   {
     "renderMode": 2,
-    "route": "/jrvrr.github.io/mapa-sitio"
+    "route": "/mapa-sitio"
   },
   {
     "renderMode": 2,
-    "route": "/jrvrr.github.io/busqueda"
+    "route": "/busqueda"
   },
   {
     "renderMode": 2,
-    "route": "/jrvrr.github.io/**"
+    "route": "/**"
   }
 ],
   entryPointToBrowserMapping: undefined,
   assets: {
-    'index.csr.html': {size: 835, hash: '384ef5c339472138864e5b595bf374d849220dae5fd9d6d4523957b0a6117266', text: () => import('./assets-chunks/index_csr_html.mjs').then(m => m.default)},
-    'index.server.html': {size: 1079, hash: 'f6e33e26d193ab68f1faefd90ff3de2c01ca6c126ac94cf8eec04670227cf9ad', text: () => import('./assets-chunks/index_server_html.mjs').then(m => m.default)},
-    'elementos/index.html': {size: 13012, hash: '1ac590f22777d420049bd78ae6203fa1350e503275889679eaceff6b5349f80e', text: () => import('./assets-chunks/elementos_index_html.mjs').then(m => m.default)},
-    'mapa-sitio/index.html': {size: 18167, hash: '5ba7c0b4ba1df654af2f483d1abb5cb713ad2597e9a9f5bbd39e4b4b2a633826', text: () => import('./assets-chunks/mapa-sitio_index_html.mjs').then(m => m.default)},
-    'breadcrumbs/index.html': {size: 14137, hash: '7e0b781d1368817729e816b7726b3956e49d7b59fc49c6a42e4f00ba095126c6', text: () => import('./assets-chunks/breadcrumbs_index_html.mjs').then(m => m.default)},
-    'menu/index.html': {size: 13587, hash: '7be58f79b219ab43764c5876254327f1d0d17570caddf2ffea498474b3c339f4', text: () => import('./assets-chunks/menu_index_html.mjs').then(m => m.default)},
-    'index.html': {size: 16262, hash: '46e32300a344a1365b8b2b753d070cae374c5dead33018b77e92f9706a0ab1c9', text: () => import('./assets-chunks/index_html.mjs').then(m => m.default)},
-    'busqueda/index.html': {size: 19055, hash: '207be8bba08950ee65c564a21630d47129318eb2381826d299b0897f837f273d', text: () => import('./assets-chunks/busqueda_index_html.mjs').then(m => m.default)},
+    'index.csr.html': {size: 819, hash: '0a6badb205ef60574ce2d3ad5a4b21bde910980174f0175a4980fc65cffdcc27', text: () => import('./assets-chunks/index_csr_html.mjs').then(m => m.default)},
+    'index.server.html': {size: 1063, hash: 'bd38e2596d35f94a825d94ac0403489c5497e7f88bde9fcd17f7feafa0988207', text: () => import('./assets-chunks/index_server_html.mjs').then(m => m.default)},
+    'index.html': {size: 16150, hash: '4dfc0bb68cc61762c666e07ef5c69356f0b314d1890f3551bdf3df685456cd20', text: () => import('./assets-chunks/index_html.mjs').then(m => m.default)},
+    'menu/index.html': {size: 13459, hash: '36a8cc01547f465f03e02ae096f01697e7f4a12e56a9b78dec3692f79aadce72', text: () => import('./assets-chunks/menu_index_html.mjs').then(m => m.default)},
+    'elementos/index.html': {size: 12884, hash: 'f2f886f13192ea33c433dc4b055e6e958cf50a6150708514b3357cc2ffaf8beb', text: () => import('./assets-chunks/elementos_index_html.mjs').then(m => m.default)},
+    'mapa-sitio/index.html': {size: 18039, hash: '64451302d1dacf42f22a56157427af93234d7858e50e36a2b4c58577e27a8995', text: () => import('./assets-chunks/mapa-sitio_index_html.mjs').then(m => m.default)},
+    'breadcrumbs/index.html': {size: 14009, hash: '7ab9992f5a745f97566ca8faf372a471e365677873f10e552fbbecf038efe544', text: () => import('./assets-chunks/breadcrumbs_index_html.mjs').then(m => m.default)},
+    'busqueda/index.html': {size: 18831, hash: '72ce9e3fc4febd8aeaa5fb65ff5580e33b75c9a606657a03e1c6634ec8d85385', text: () => import('./assets-chunks/busqueda_index_html.mjs').then(m => m.default)},
     'styles-MYJFEBJ4.css': {size: 13204, hash: 'VhuLoCO66to', text: () => import('./assets-chunks/styles-MYJFEBJ4_css.mjs').then(m => m.default)}
   },
 };
