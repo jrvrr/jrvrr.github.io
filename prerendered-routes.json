@@ -1,0 +1,10 @@
+{
+  "routes": {
+    "/": {},
+    "/breadcrumbs": {},
+    "/busqueda": {},
+    "/elementos": {},
+    "/mapa-sitio": {},
+    "/menu": {}
+  }
+}
